@@ -6,6 +6,6 @@ The program implements the following main functions:
 - **Automation**: The program automatically updates files such as README.md, when adding new features or logos.
 
 
-#Important! This program is just a fictional example.
+# Important! This program is just a fictional example.
 
 
