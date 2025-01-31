@@ -1,7 +1,7 @@
 # Developer
 
-The project was developed by ** Hackron **. The following technologies are used to create the program:
-- ** Git ** for version control.
+The project was developed by **Hackron**. The following technologies are used to create the program:
+- **Git** for version control.
 - **GitHub** for hosting the repository.
 - **Markdown** for creating documentation.
 
